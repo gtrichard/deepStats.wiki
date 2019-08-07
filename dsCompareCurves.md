@@ -1,5 +1,5 @@
-dsCompareCurves: Comparing multiple genomic scores at multiple regions sets
-===========================================================================
+Comparing multiple genomic scores at multiple regions sets
+==========================================================
 
 Description of the tool
 -----------------------
