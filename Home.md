@@ -1,4 +1,4 @@
-<img src="https://github.com/gtrichard/deepStats/blob/master/docs/images/deepStats_logo.png?raw=true" width="500px" class="center">
+<img src="https://github.com/gtrichard/deepStats/blob/master/docs/images/deepStats_logo.png?raw=true" width="720px" class="center">
 
 ### Welcome to the deepStats wiki!
 
