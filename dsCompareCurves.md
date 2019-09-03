@@ -21,21 +21,21 @@ Command-line help
 | **`--output`, `-o`** | Output prefix. Three files will be generated, a .pdf file containing the plot and a .dscc file containing the bootsraps information ( RDS file ). If a .dscc file is provided as input, only the plot will be produced as pdf |
 | **`--comparison`, `-c`** | When specifying 'regions' or 'scores', force a given comparison. The correct comparison to perform is otherwise automatically detected |
 | **`--scoreLabels`** | Names of the scores to be displayed on the plots. It must be provided as text seperated by semi-colons, i.e. 'Score A;Score B;Score C' |
-| **`--regionLabels`** | Names of the regions to be displayed on the plots. It must be provided as text seperated by semi-colons, i.e. 'Regions A; Regions B; Regions C' |
+| **`--regionLabels`** | Names of the regions to be displayed on the plots. It must be provided as text seperated by semi-colons, i.e. 'Regions A;Regions B;Regions C' |
 | **`--signalName`** | Name given to the signal, for instance 'H3K4me3 log2input'. Default: 'Genomic signal |
 | **`--bootstraps`, `-b`** | Number of bootstraps to perform. Default: 1000 |
 | **`--bootstrapsCI`** | Confidence intervals (CI) threshold for bootstraps. Default: 0.95 |
 | **`--CPU`, `-p`** | Number of CPU to use. Default: 4 |
-| **`--wilcoxThreshold`** | Threshold used to define significant bins on the Wilcoxon rank-sum test plot. Default: 0.0 |
-| **`--firstRegionName`** | Name of the central or left region. Default: TS |
-| **`--secondRegionName`** | Name of the right region, only used when deeptools computeMatrix ran in scaled-regions mode. Default: TE |
-| **`--bootPlotShareY`** | Given TRUE or FALSE, defines if the bootstraps plots should share the same scale on the y axis or not. Default: TRU |
+| **`--wilcoxThreshold`** | Threshold used to define significant bins on the Wilcoxon rank-sum test plot. Default: 0.05 |
+| **`--firstRegionName`** | Name of the central or left region. Default: TSS |
+| **`--secondRegionName`** | Name of the right region, only used when deeptools computeMatrix ran in scaled-regions mode. Default: TES |
+| **`--bootPlotShareY`** | Given TRUE or FALSE, defines if the bootstraps plots should share the same scale on the y axis or not. Default: TRUE |
 | **`--bootPlotColors`** | Change the bootstraps plot color palette to a user-provided one. The file must be tab-delimited and contain for each line two HTML color codes ( #3366CC   #769EF2 ). The first column corresponds to the mean color, the second column corresponds to the color of the bootstrap confidence interval shadowed area. The default color scale contains 6 colors that are color blind friendly using the dichromat R package |
 | **`--bootPlotRatio`** | Changes the aspect ratio of the plot. A value < 1 results in a wide plot, a value > 1 results in a narrow plot. Default: 0.85 |
-| **`--bootPlotWidth`** | How large the bootstraps plot should be. Default: 5. |
-| **`--bootPlotHeight`** | How tall the bootstraps plot should be. Default: 3. |
-| **`--wilcoxPlotWidth`** | How large the Wilcoxon rank-sum test plot should be. Default: 4. |
-| **`--wilcoxPlotHeight`** | How tall the Wilcoxon rank-sum test  plot should be. Default: 4. |
+| **`--bootPlotWidth`** | How large the bootstraps plot should be. Default: 5 |
+| **`--bootPlotHeight`** | How tall the bootstraps plot should be. Default: 3 |
+| **`--wilcoxPlotWidth`** | How large the Wilcoxon rank-sum test plot should be. Default: 4 |
+| **`--wilcoxPlotHeight`** | How tall the Wilcoxon rank-sum test  plot should be. Default: 4 |
 | **`--font`** | Font used for plotting, given a TTF file. Default is usually Helvetica |
 
 Example usage
