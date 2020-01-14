@@ -4,7 +4,7 @@
 
 Here you will be able to find all the documentation related to the **deepStats tools**.
 
-Below is are presented the different tools, click the name of the tool to access its documentation, or access it via the menu on the right.
+Below are presented the different tools, click the name of the tool to access its documentation, or access it via the menu on the right.
 
 
 | Tool name         | Description                                          |
