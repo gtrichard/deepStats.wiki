@@ -33,9 +33,9 @@ ChrX 44217713
 If `data/DMRs.bed` is containing the following information:
 
 ```
-Chr1 0    100
-Chr1 130  240
-Chr1 4000 4120
+Chr1 0    103
+Chr1 130  133
+Chr1 4000 4003
 ```
 
 Then `bedGraphs/DMR.bedGraph` will contain the entire Chr1 binned in windows of 10kb with the following first lines:
