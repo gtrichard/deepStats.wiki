@@ -17,15 +17,15 @@ Command-line help
 
 | Command  | Description |
 | ------------- | ------------- |
-| **`-i`, `--input`** | DeepTools file obtained from computeMatrix --outFileNameMatrix. Alternatively, a .dscc file from previous dsCompareCurves runs can be provided for replotting purposes and to avoid the bootstraps computation once more |
-| **`--output`, `-o`** | Output prefix. Three files will be generated, a .pdf file containing the plot and a .dscc file containing the bootsraps information ( RDS file ). If a .dscc file is provided as input, only the plot will be produced as pdf |
-| **`--comparison`, `-c`** | When specifying 'regions' or 'scores', force a given comparison. The correct comparison to perform is otherwise automatically detected |
+| **`--input` `-i`** | DeepTools file obtained from computeMatrix --outFileNameMatrix. Alternatively, a .dscc file from previous dsCompareCurves runs can be provided for replotting purposes and to avoid the bootstraps computation once more |
+| **`--output` `-o`** | Output prefix. Three files will be generated, a .pdf file containing the plot and a .dscc file containing the bootsraps information ( RDS file ). If a .dscc file is provided as input, only the plot will be produced as pdf |
+| **`--comparison` `-c`** | When specifying 'regions' or 'scores', force a given comparison. The correct comparison to perform is otherwise automatically detected |
 | **`--scoreLabels`** | Names of the scores to be displayed on the plots. It must be provided as text seperated by semi-colons, i.e. 'Score A;Score B;Score C' |
 | **`--regionLabels`** | Names of the regions to be displayed on the plots. It must be provided as text seperated by semi-colons, i.e. 'Regions A;Regions B;Regions C' |
 | **`--signalName`** | Name given to the signal, for instance 'H3K4me3 log2input'. Default: 'Genomic signal |
-| **`--bootstraps`, `-b`** | Number of bootstraps to perform. Default: 1000 |
+| **`--bootstraps` `-b`** | Number of bootstraps to perform. Default: 1000 |
 | **`--bootstrapsCI`** | Confidence intervals (CI) threshold for bootstraps. Default: 0.95 |
-| **`--CPU`, `-p`** | Number of CPU to use. Default: 4 |
+| **`--CPU` `-p`** | Number of CPU to use. Default: 4 |
 | **`--wilcoxThreshold`** | Threshold used to define significant bins on the Wilcoxon rank-sum test plot. Default: 0.05 |
 | **`--firstRegionName`** | Name of the central or left region. Default: TSS |
 | **`--secondRegionName`** | Name of the right region, only used when deeptools computeMatrix ran in scaled-regions mode. Default: TES |
