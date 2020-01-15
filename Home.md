@@ -6,12 +6,12 @@ Here you will be able to find all the documentation related to the **deepStats t
 
 Below are presented the different tools, click the name of the tool to access its documentation, or access it via the menu on the right.
 
-
 | Tool name         | Description                                          |
 | ----------------- | ---------------------------------------------------- |
-| [dsBedFeaturesDensity] | computes BED files features density along the genome given a bin size, output as bedGraphs |
-| [dsCompareCurves] | compares multiple genomic scores at multiple regions sets by bootstraps and per-bin distribution test |
-
+| [dsCompareCurves] | compares multiple genomic scores at multiple regions sets by bootstraps and per-bin distribution test. |
+| [dsComputeBEDDensity] | computes BED files features density along the genome given a bin size, output as bedGraphs. |
+| [dsComputeGCCoverage] | calculates the GC% along the genome for bins of a given size in a memory efficient way. |
 
 [dsCompareCurves]: https://github.com/gtrichard/deepStats/wiki/dsCompareCurves
-[dsBedFeaturesDensity]: https://github.com/gtrichard/deepStats/wiki/dsBedFeaturesDensity
+[dsComputeBEDDensity]: https://github.com/gtrichard/deepStats/wiki/dsComputeBEDDensity
+[dsComputeGCCoverage]: https://github.com/gtrichard/deepStats/wiki/dsComputeGCCoverage
