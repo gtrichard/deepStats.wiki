@@ -6,6 +6,8 @@ Description of the tool
 
 **dsComputeGCCoverage** aims at calculating the GC content along a binned genome, and outputs it as a bedGraph. Multiple genomes can be passed to this tool as fasta files (not necessarily indexed) and the bins size is provided by the user.
 
+**dsComputeGCCoverage** works in a memory efficient way, since sequences are pulled bin by bin from the fasta files, thus allowing to not load the entire fasta in the RAM. It is therefore unnecessary to split genomes fasta files per chromosome to use this tool.
+
 Command-line help
 -----------------
 
