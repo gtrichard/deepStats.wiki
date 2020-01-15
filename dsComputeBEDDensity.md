@@ -4,17 +4,17 @@ Computing BED files features density along the genome
 Description of the tool
 -----------------------
 
-**dsBedFeaturesDensity** aim is to transform BED files into bedGraphs, by binning the genome into windows of a given size, and by computing the overlap of the BED files features with those bins, hence allowing the computation of BED files features density along the genome.
+**dsComputeBEDDensity** aim is to transform BED files into bedGraphs, by binning the genome into windows of a given size, and by computing the overlap of the BED files features with those bins, hence allowing the computation of BED files features density along the genome.
 
 Command-line help
 -----------------
 
 | Command  | Description |
 | ------------- | ------------- |
-| **`-i`, `--input`** | BED files from which features density will be calculated. |
-| **`-c`, `--chromSize`** | Tab-delimited file containing chromosome sizes. |
-| **`-w`, `--windowSize`** | Size of the window used to binify the genome and calculate bed files density. Default: 1000. |
-| **`-o`, `--output`** | bedGraph file(s) output prefix name(s) ('.bedGraph' is automatically added at the end of the given prefix, one bedGraph per input file). |
+| **`--input` `-i`** | BED files from which features density will be calculated. |
+| **`--chromSize` `-c`** | Tab-delimited file containing chromosome sizes. |
+| **`--windowSize` `-w`** | Size of the window used to binify the genome and calculate bed files density. Default: 1000. |
+| **`--output` `-o`** | bedGraph file(s) output prefix name(s) ('.bedGraph' is automatically added at the end of the given prefix, one bedGraph per input file). |
 
 Example usage
 -------------
