@@ -19,7 +19,7 @@ Command-line help
 Example usage
 -------------
 
-`dsBedFeaturesDensity -i data/DMRs.bed data/genes.bed -o bedGraphs/DMR bedGraphs/genes -w 10000 -c data/chromsizes`
+`dsComputeBEDDensity -i data/DMRs.bed data/genes.bed -o bedGraphs/DMR bedGraphs/genes -w 10000 -c data/chromsizes`
 
 With `chromsizes` being a tab-delimited file resembling to:
 
