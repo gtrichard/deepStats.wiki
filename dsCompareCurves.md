@@ -45,7 +45,7 @@ We consider two set of regions, conserved genes, and unconserved genes in Drosop
 Prior to ``dsCompareCurves``, we used **deepTools** ``computeMatrix scale-regions`` with the two bed files as regions, and the three histone marks bigwig tracks as scores. We also added the optional parameter ``outFileNameMatrix`` in order to get the output as a tab-delimited file (.txt).
 
 ```
-computeMatrix -R conserved_genes.bed unconserved_genes.bed \
+computeMatrix scaled-regions -R conserved_genes.bed unconserved_genes.bed \
 -S H3K4me3_modENCORE.bw H3K36me3_modENCORE.bw HP1a_modENCODE.bw \
 -a 1000 -b 1000 -m 3000 -o deeptools_computeMatrix_output.npz \
 --outFileNameMatrix deeptools_computeMatrix_output.txt 
