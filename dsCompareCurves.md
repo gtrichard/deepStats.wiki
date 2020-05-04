@@ -56,7 +56,7 @@ For more information about deepTools computeMatrix: https://deeptools.readthedoc
 The latter file `deeptools_computeMatrix_output.txt ` is then used as input for the present tool in "regions" mode, in order to compare the conserved and unconserved genes for each one of the three histone marks scores.
 
 ```
-dsCompareCurves -i dt_matrix.txt -o output \
+dsCompareCurves -i deeptools_computeMatrix_output.txt -o output \
 --signalName "ChIP-seq normalized Log2ratio" \
 --scoreLabel "H3K4me3;H3K36me3;HP1a" \
 --regionLabel "Conserved genes;Unconserved genes" \
